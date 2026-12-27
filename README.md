@@ -16,3 +16,5 @@ You are the model. Your loss starts at 10.82 (pure guessing) and falls each time
 **After changing content:** `python build/verify_content.py [world or quest]` runs every reference solution against its tests, with two seeds. `build/play_through.py` plays the whole game against a test server; never point it at your real progress.
 
 Your code runs with your own user rights, as in any local notebook. The server only listens on this computer.
+
+**Licence:** [MIT](LICENSE). The bundled editor and fonts keep their own licences, see [web/vendor/LICENSES.md](web/vendor/LICENSES.md).
